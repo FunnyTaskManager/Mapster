@@ -1,9 +1,9 @@
-## Interface: 30300
+## Interface: 50400
 ## Notes: |@Version: 6@|Simple Map Mod
 ## Notes-zhCN: |@Version: 6@|简单实用的地图模块
 ## Notes-frFR: |@Version: 6@|Simples modifications de la carte.
 ## Title: Mapster
-## Author: Nevcairiel
+## Author: Sirus
 ## SavedVariables: MapsterDB
 ## X-Category: Map
 ## Version: 1.3.9
