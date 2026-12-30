@@ -1,7 +1,8 @@
 ## Interface: 50400
-## Notes: |@Version: 6@|Simple Map Mod
-## Notes-zhCN: |@Version: 6@|简单实用的地图模块
-## Notes-frFR: |@Version: 6@|Simples modifications de la carte.
+## X-SIRUS-VERSION: 1
+## Notes: Simple Map Mod
+## Notes-zhCN: 简单实用的地图模块
+## Notes-frFR: Simples modifications de la carte.
 ## Title: Mapster
 ## Author: Sirus
 ## SavedVariables: MapsterDB
